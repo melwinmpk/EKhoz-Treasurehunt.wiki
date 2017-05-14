@@ -1,7 +1,7 @@
 Welcome to the EKhoz-Treasure hunt wiki!
 ## This project works in WampServer!!!!
 
-#HOW TO RUN THIS PROJECT
+# HOW TO RUN THIS PROJECT
 
 1)copy the th_final folder in C:\wamp64\www\
 
